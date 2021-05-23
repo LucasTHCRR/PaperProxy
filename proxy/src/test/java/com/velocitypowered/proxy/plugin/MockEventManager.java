@@ -17,6 +17,8 @@
 
 package com.velocitypowered.proxy.plugin;
 
+import com.velocitypowered.proxy.event.VelocityEventManager;
+
 /**
  * A mock {@link VelocityEventManager}. Must be shutdown after use!
  */
